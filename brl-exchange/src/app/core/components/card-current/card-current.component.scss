@@ -1,0 +1,41 @@
+.card-current {
+  width: 80%;
+  padding: 16px;
+  margin-top: 24px;
+  text-align: left;
+
+  .exchange-label {
+    font-family: "Roboto", sans-serif;
+    color: #262626;
+    font-weight: 600;
+  }
+
+  .date-label {
+    color: #333333;
+    font-family: "Roboto", sans-serif;
+  }
+
+  .currency-label {
+    font-family: "Roboto", sans-serif;
+    color: #07b0fb;
+    font-weight: 600;
+
+  }
+
+  .value-label {
+    font-family: "Roboto", sans-serif;
+    color: #07b0fb;
+    background-color: #def7ff;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 55px;
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  .last-days {
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    color: #262626;
+  }
+}

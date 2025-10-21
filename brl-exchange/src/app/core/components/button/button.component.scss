@@ -1,0 +1,29 @@
+.button-container {
+  text-align: center;
+  margin-top: 15px;
+}
+button.btn.custom-button {
+    margin-top: 15px;
+}
+
+.custom-button {
+  width: 80%;
+  height: 45px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-variant-numeric: lining-nums tabular-nums;
+
+  color: #FFFFFF;
+  background-color: #07B0FB;
+  border: none;
+  border-radius: 50px;
+  display: inline-block;
+  vertical-align: middle;
+  cursor: pointer;
+}
