@@ -4,20 +4,22 @@
 
   <!-- Input e botão -->
   <div class="mt-4">
-    <app-input
-  [(value)]="currency">></app-input>
-  <app-button label="EXCHANGE RESULT"  (clicked)="onExchange()"></app-button>
+    <app-input [(value)]="currency"></app-input>
+    <app-button label="EXCHANGE RESULT" (click)="onExchange()"></app-button>
   </div>
 
   <!-- Resultado atual -->
-  <div *ngIf="showCurrent" class="mt-5">
-    <app-card-current (toggleHistoryEvent)="toggleHistory()"></app-card-current>
-
-
+  <div *ngIf="showCurrent && currentRate" class="mt-5">
+    <app-card-current
+      [exchangeRate]="currentRate"
+      (toggleHistoryEvent)="toggleHistory()"
+    >
+      ></app-card-current
+    >
 
     <!-- Histórico -->
     <div *ngIf="showHistory" class="mt-3 history-container">
-      <app-card-history ></app-card-history>
+      <app-card-history [historyArray]="historyArray"></app-card-history>
     </div>
   </div>
 

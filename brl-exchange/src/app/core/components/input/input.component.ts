@@ -7,7 +7,8 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 })
 export class InputCurrencyComponent {
   @Input() value: string = '';
-  @Output() valueChange = new EventEmitter<string>(); // para enviar o valor de volta
+
+  @Output() valueChange = new EventEmitter<string>();
 
   onInputChange(event: Event) {
     const input = event.target as HTMLInputElement;

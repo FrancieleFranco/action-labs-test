@@ -1,22 +1,25 @@
 <div class="d-flex flex-column align-items-center position-relative w-100">
   <hr class="divider" />
 </div>
-<div class="card-current-wrapper p-3 mx-auto">
+<div class="card-current-wrapper p-3 mx-auto" *ngFor="let rate of historyArray">
   <div class="card-history p-3 mx-auto">
-    <div class="date-label mb-2">09/03/2022</div>
+    <div class="date-label mb-2">{{ rate.date | date:'dd/MM/yyyy' }}</div>
 
     <div class="d-flex justify-content-between mb-1">
-      <div>Open: <span class="value">R$ 5.0666</span></div>
-      <div>High: <span class="value">R$ 5.0689</span></div>
+      <div>Open: <span class="value">R$ R$ {{ rate.open | number:'1.4-4' }}</span></div>
+      <div>High: <span class="value">R${{ rate.high | number:'1.4-4' }}</span></div>
     </div>
 
     <div class="d-flex justify-content-between mb-1">
-      <div>Close: <span class="value">R$ 5.0038</span></div>
-      <div>Low: <span class="value">R$ 4.9836</span></div>
+      <div>Close: <span class="value">R$ {{ rate.close | number:'1.4-4' }}</span></div>
+      <div>Low: <span class="value">R$ {{ rate.low | number:'1.4-4' }}6</span></div>
     </div>
 
     <div class="close-diff mt-2">
-      Close diff (%): <span class="text-danger fw-bold">-1.15%</span>
+      Close diff (%): <span class="fw-bold" [ngStyle]="{
+       color: rate.closeDiff! < 0 ? '#FF4C4C' : '#69C669'
+    }"
+  > {{ (rate.closeDiff! * 100) | number:'1.0-0' }}</span>
     </div>
   </div>
 </div>

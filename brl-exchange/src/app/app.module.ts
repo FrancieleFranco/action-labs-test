@@ -1,6 +1,6 @@
 import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
-import { FormsModule } from '@angular/forms';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { NgModule } from '@angular/core';
 
 import { AppComponent } from './app.component';
@@ -15,6 +15,7 @@ import { InputCurrencyComponent } from './core/components/input/input.component'
 import { ButtonComponent } from './core/components/button/button.component';
 import { CardCurrentComponent } from './core/components/card-current/card-current.component';
 import { CardHistoryComponent } from './core/components/card-history/card-history';
+import { HttpClientModule } from '@angular/common/http';
 
 
 @NgModule({
@@ -31,7 +32,9 @@ import { CardHistoryComponent } from './core/components/card-history/card-histor
   imports: [
     BrowserModule,
     FormsModule,
-    AppRoutingModule
+    AppRoutingModule,
+    HttpClientModule,
+    ReactiveFormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]
